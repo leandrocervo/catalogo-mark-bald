@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Catálogo de Livros — Executivo</title>
+  <meta name="description" content="Landing page executiva com catálogo de livros e links de compra." />
+
+
+  <!-- ✅ CSS correto -->
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <header class="topbar">
+  <div class="container topbar__inner">
+    
+    <div class="brand-text">
+      <span class="brand__logo" aria-hidden="true"></span>
+      <span class="brand__name">Mark Bald</span>
+    </div>
+
+    <div class="topbar__right">
+      <a class="btn btn--author" href="./about.html">Sobre o Autor</a>
+
+      <div class="search">
+        <input
+          id="searchInput"
+          class="input"
+          type="search"
+          placeholder="Buscar por título, autor ou categoria..."
+          aria-label="Buscar livros"
+        />
+      </div>
+    </div>
+
+  </div>
+</header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Livros em destaque</h1>
+      <p>Uma seleção executiva com páginas individuais e botão de compra (Amazon).</p>
+    </section>
+
+    <section class="grid" id="booksGrid" aria-label="Lista de livros">
+      <!-- Cards via JS -->
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> Catálogo de Livros. Feito para conversão e clareza.</small>
+    </footer>
+  </main>
+
+  <!-- ✅ JS corretos -->
+  <script src="../assets/data.js"></script>
+  <script src="../assets/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Livro — Detalhes</title>
+  <meta name="description" content="Detalhes do livro e botão de compra." />
+
+  <!-- ✅ CSS correto -->
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <header class="topbar">
+  <div class="container topbar__inner">
+
+    <a class="backlink" href="./index.html">← Voltar</a>
+
+    <div class="topbar__right">
+      <a class="btn btn--author" href="./about.html">Sobre o Autor</a>
+    </div>
+
+  </div>
+</header>
+
+  <main class="container">
+    <section id="bookView" class="book">
+      <!-- Conteúdo via JS -->
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> Catálogo de Livros.</small>
+    </footer>
+  </main>
+
+  <!-- ✅ JS corretos -->
+  <script src="../assets/data.js"></script>
+  <script src="../assets/book.js"></script>
+</body>
+</html>

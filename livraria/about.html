@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sobre o Autor — Mark Bald</title>
+  <meta name="description" content="Página sobre o autor Mark Bald, engenheiro civil." />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <header class="topbar">
+  <div class="container topbar__inner">
+
+    <a class="backlink" href="./index.html">← Voltar</a>
+
+    <div class="brand-text">
+      <span class="brand__logo" aria-hidden="true"></span>
+      <span class="brand__name">Mark Bald</span>
+    </div>
+
+  </div>
+</header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Sobre o Autor</h1>
+      <p>Conheça o autor por trás das obras apresentadas no catálogo.</p>
+    </section>
+    
+
+    <section class="about card" style="padding:18px;">
+      <div class="about__wrap" style="display:grid; gap:16px; grid-template-columns: 1fr; align-items:start;">
+        <div>
+          <div class="badge">Autor</div>
+          <h2 style="margin:10px 0 6px;">Mark Bald</h2>
+          <p style="margin:0; color: var(--muted);">Engenheiro Civil</p>
+        </div>
+
+        <div>
+          <h3 style="margin:0 0 8px;">Biografia</h3>
+          <p style="margin:0; line-height:1.7; color: rgba(232,238,252,.88);">
+            Mark Bald é engenheiro civil e autor de livros voltados a conhecimento prático e desenvolvimento profissional.
+            Seus trabalhos buscam apresentar ideias com clareza, objetividade e aplicação direta no mundo real.
+          </p>
+
+          <div style="margin-top:14px;">
+            <h3 style="margin:0 0 8px;">Objetivo do catálogo</h3>
+            <p style="margin:0; line-height:1.7; color: rgba(232,238,252,.88);">
+              Esta página foi criada para divulgar as obras e facilitar o acesso ao link de compra na Amazon.
+            </p>
+          </div>
+
+          <div class="book__actions" style="margin-top:18px;">
+            <a class="btn btn--primary" href="./index.html">Ver livros</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <small>© <span id="year"></span> Catálogo de Livros.</small>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
